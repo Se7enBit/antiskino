@@ -62,5 +62,9 @@
     "jest-expo": "~58.0.15",
     "prettier": "^3.10.1",
     "typescript": "~6.0.3"
+  },
+  "overrides": {
+    "jsdom": "^27.4.0",
+    "@types/jsdom": "^28.0.3"
   }
 }
